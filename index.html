@@ -1,0 +1,704 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;The Smart Inventory &amp; Stock Control Checklist | Calling91&lt;/title&gt;
+  &lt;meta name="description" content="Evaluate your small manufacturing business inventory management with our interactive 15-point checklist. Get a live score, discover automation opportunities, and plan your inventory improvement journey.">
+  &lt;meta name="keywords" content="inventory checklist, stock control, small manufacturing, inventory management, automation opportunity assessment">
+  &lt;meta property="og:title" content="The Smart Inventory & Stock Control Checklist | Calling91">
+  &lt;meta property="og:description" content="Evaluate your small manufacturing business inventory management with our interactive 15-point checklist.">
+  &lt;meta property="og:type" content="website">
+  &lt;style&gt;
+    :root {
+      --navy: #071B3B;
+      --electric-blue: #1677F2;
+      --yellow: #FFC629;
+      --light-bg: #F8FAFB;
+      --white: #FFFFFF;
+      --gray-100: #F0F2F5;
+      --gray-200: #D9DCE1;
+      --gray-400: #8C94A0;
+      --gray-600: #5A6270;
+      --gray-800: #2D333B;
+      --success: #389E0D;
+      --warning: #FA8C16;
+      --danger: #CF1322;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; color: var(--gray-800); background: var(--light-bg); line-height: 1.6; }
+    a { color: var(--electric-blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header / Nav */
+    header { background: var(--white); border-bottom: 1px solid var(--gray-200); position: sticky; top: 0; z-index: 100; }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-size: 1.25rem; font-weight: 700; color: var(--navy); }
+    .logo img { height: 32px; }
+    .logo-text { color: var(--navy); }
+    .logo-text span { color: var(--electric-blue); }
+    nav ul { display: flex; gap: 24px; list-style: none; }
+    nav a { color: var(--gray-600); font-weight: 500; font-size: 0.95rem; }
+    nav a:hover { color: var(--electric-blue); text-decoration: none; }
+    .nav-cta { background: var(--electric-blue); color: var(--white) !important; padding: 8px 20px; border-radius: 6px; font-weight: 600; transition: background 0.2s; }
+    .nav-cta:hover { background: #0f5fc9; text-decoration: none; }
+
+    /* Hero */
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, #0D2D52 100%); color: var(--white); padding: 80px 0 60px; }
+    .hero-content { display: flex; align-items: center; gap: 40px; }
+    .hero-text { flex: 1; }
+    .hero-text h1 { font-size: 2.5rem; font-weight: 800; line-height: 1.2; margin-bottom: 16px; }
+    .hero-text h1 span { color: var(--yellow); }
+    .hero-text p { font-size: 1.15rem; color: rgba(255,255,255,0.8); margin-bottom: 28px; max-width: 520px; }
+    .hero-cta { display: inline-flex; align-items: center; gap: 8px; background: var(--yellow); color: var(--navy); padding: 14px 28px; border-radius: 8px; font-weight: 700; font-size: 1.05rem; transition: transform 0.2s, box-shadow 0.2s; }
+    .hero-cta:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255,198,41,0.4); text-decoration: none; }
+    .hero-visual { flex: 0 0 340px; display: flex; justify-content: center; }
+    .hero-checklist-preview { background: var(--white); border-radius: 12px; padding: 24px; width: 300px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+    .hero-checklist-preview h3 { color: var(--navy); font-size: 1rem; margin-bottom: 16px; }
+    .hero-checklist-preview .preview-item { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 0.85rem; color: var(--gray-600); }
+    .hero-checklist-preview .preview-item .check-icon { width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700; }
+    .hero-checklist-preview .preview-item .check-icon.yes { background: #D4EDDA; color: var(--success); }
+    .hero-checklist-preview .preview-item .check-icon.no { background: #F8D7DA; color: var(--danger); }
+    .hero-checklist-preview .preview-item .check-icon.empty { background: var(--gray-100); color: var(--gray-400); }
+
+    /* Section Styles */
+    section { padding: 60px 0; }
+    .section-title { text-align: center; margin-bottom: 48px; }
+    .section-title h2 { font-size: 2rem; color: var(--navy); margin-bottom: 12px; }
+    .section-title p { color: var(--gray-600); max-width: 600px; margin: 0 auto; font-size: 1.05rem; }
+
+    /* Pain Points */
+    .pain-points { background: var(--white); }
+    .pain-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+    .pain-card { background: var(--light-bg); border: 1px solid var(--gray-200); border-radius: 12px; padding: 28px; text-align: center; transition: transform 0.2s, box-shadow 0.2s; }
+    .pain-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    .pain-card .icon { width: 56px; height: 56px; border-radius: 12px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-size: 1.5rem; }
+    .pain-card h3 { color: var(--navy); margin-bottom: 8px; font-size: 1.1rem; }
+    .pain-card p { color: var(--gray-600); font-size: 0.92rem; }
+
+    /* Checklist */
+    .checklist { background: var(--light-bg); }
+    .score-display { background: var(--white); border-radius: 16px; padding: 32px; margin-bottom: 40px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.04); border: 1px solid var(--gray-200); }
+    .score-number { font-size: 4rem; font-weight: 800; color: var(--navy); line-height: 1; }
+    .score-label { font-size: 1.1rem; color: var(--gray-600); margin-top: 8px; }
+    .score-band { margin-top: 16px; padding: 12px 24px; border-radius: 8px; font-weight: 700; font-size: 1.05rem; display: inline-block; }
+    .band-strong { background: #D4EDDA; color: var(--success); }
+    .band-room { background: #FFF3CD; color: #856404; }
+    .band-opportunity { background: #F8D7DA; color: var(--danger); }
+    .unanswered-count { margin-top: 12px; font-size: 0.95rem; color: var(--gray-600); }
+
+    .checklist-groups { display: flex; flex-direction: column; gap: 32px; }
+    .checklist-group { background: var(--white); border-radius: 12px; padding: 28px; border: 1px solid var(--gray-200); }
+    .checklist-group h3 { color: var(--navy); font-size: 1.15rem; margin-bottom: 4px; display: flex; align-items: center; gap: 10px; }
+    .checklist-group h3 .group-badge { background: var(--electric-blue); color: var(--white); padding: 2px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+    .checklist-group .group-desc { color: var(--gray-600); font-size: 0.9rem; margin-bottom: 20px; padding-left: 0; }
+    .check-item { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid var(--gray-100); }
+    .check-item:last-child { border-bottom: none; }
+    .check-item label { flex: 1; cursor: pointer; font-size: 0.95rem; color: var(--gray-800); }
+    .check-item input[type="radio"] { display: none; }
+    .radio-group { display: flex; gap: 8px; flex-shrink: 0; }
+    .radio-btn { position: relative; }
+    .radio-btn input { position: absolute; opacity: 0; }
+    .radio-btn span { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--gray-200); cursor: pointer; font-size: 0.85rem; font-weight: 600; color: var(--gray-400); transition: all 0.2s; }
+    .radio-btn input:checked + span.yes-btn { background: var(--success); border-color: var(--success); color: var(--white); }
+    .radio-btn input:checked + span.no-btn { background: var(--danger); border-color: var(--danger); color: var(--white); }
+    .radio-btn span.yes-btn:hover, .radio-btn span.no-btn:hover { transform: scale(1.1); }
+
+    .checklist-actions { text-align: center; margin-top: 32px; }
+    .btn-primary { background: var(--electric-blue); color: var(--white); padding: 14px 32px; border: none; border-radius: 8px; font-size: 1.05rem; font-weight: 700; cursor: pointer; transition: background 0.2s, transform 0.2s; }
+    .btn-primary:hover { background: #0f5fc9; transform: translateY(-2px); }
+    .btn-secondary { background: var(--white); color: var(--navy); padding: 14px 32px; border: 2px solid var(--navy); border-radius: 8px; font-size: 1.05rem; font-weight: 700; cursor: pointer; transition: all 0.2s; margin-left: 12px; }
+    .btn-secondary:hover { background: var(--navy); color: var(--white); }
+
+    /* AI Opportunities */
+    .ai-section { background: linear-gradient(135deg, var(--navy) 0%, #0D2D52 100%); color: var(--white); }
+    .ai-section .section-title h2 { color: var(--white); }
+    .ai-section .section-title p { color: rgba(255,255,255,0.75); }
+    .ai-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 32px; }
+    .ai-card { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 24px; text-align: center; transition: background 0.2s; }
+    .ai-card:hover { background: rgba(255,255,255,0.12); }
+    .ai-card .ai-icon { font-size: 2rem; margin-bottom: 12px; }
+    .ai-card h3 { font-size: 1rem; margin-bottom: 8px; }
+    .ai-card p { font-size: 0.85rem; color: rgba(255,255,255,0.7); }
+    .ai-note { background: rgba(255,255,255,0.06); border-left: 4px solid var(--yellow); padding: 20px; border-radius: 0 8px 8px 0; max-width: 800px; margin: 0 auto; }
+    .ai-note p { color: rgba(255,255,255,0.8); font-size: 0.95rem; }
+
+    /* CTA */
+    .cta-section { background: var(--white); text-align: center; }
+    .cta-box { background: var(--light-bg); border: 2px solid var(--yellow); border-radius: 16px; padding: 48px 40px; max-width: 700px; margin: 0 auto; }
+    .cta-box h2 { color: var(--navy); font-size: 1.8rem; margin-bottom: 12px; }
+    .cta-box p { color: var(--gray-600); margin-bottom: 28px; font-size: 1.05rem; }
+
+    /* Lead Form */
+    .lead-form { max-width: 540px; margin: 0 auto; text-align: left; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-weight: 600; color: var(--navy); margin-bottom: 6px; font-size: 0.92rem; }
+    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--gray-200); border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: border-color 0.2s, box-shadow 0.2s; background: var(--white); }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--electric-blue); box-shadow: 0 0 0 3px rgba(22,119,242,0.15); }
+    .form-group .error-msg { color: var(--danger); font-size: 0.82rem; margin-top: 4px; display: none; }
+    .form-group.has-error input, .form-group.has-error textarea { border-color: var(--danger); }
+    .form-group.has-error .error-msg { display: block; }
+    .form-group .optional { font-weight: 400; color: var(--gray-400); font-size: 0.82rem; }
+    .form-group textarea { resize: vertical; min-height: 80px; }
+    .form-submit { margin-top: 8px; }
+    .form-privacy { text-align: center; margin-top: 12px; font-size: 0.82rem; color: var(--gray-400); }
+
+    /* Footer */
+    footer { background: var(--navy); color: rgba(255,255,255,0.7); padding: 40px 0; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+    .footer-left { display: flex; align-items: center; gap: 10px; }
+    .footer-left .logo-text { color: var(--white); font-size: 1.1rem; font-weight: 700; }
+    .footer-left .logo-text span { color: var(--yellow); }
+    .footer-links { display: flex; gap: 20px; list-style: none; }
+    .footer-links a { color: rgba(255,255,255,0.7); font-size: 0.9rem; }
+    .footer-links a:hover { color: var(--white); }
+    .footer-copy { width: 100%; text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.85rem; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero-content { flex-direction: column; text-align: center; }
+      .hero-text h1 { font-size: 1.8rem; }
+      .hero-text p { margin-left: auto; margin-right: auto; }
+      .hero-visual { flex: none; }
+      .hero-checklist-preview { width: 100%; max-width: 300px; }
+      nav ul { display: none; }
+      .section-title h2 { font-size: 1.5rem; }
+      .check-item { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .radio-group { align-self: flex-end; }
+      .score-number { font-size: 3rem; }
+      .footer-inner { flex-direction: column; text-align: center; }
+      .cta-box { padding: 32px 20px; }
+    }
+    @media (max-width: 480px) {
+      .hero { padding: 48px 0 36px; }
+      .hero-text h1 { font-size: 1.5rem; }
+      section { padding: 40px 0; }
+      .checklist-group { padding: 20px 16px; }
+    }
+
+    /* Print styles */
+    @media print {
+      header, .hero, .pain-points, .ai-section, .cta-section, footer, .checklist-actions, .score-display, .ai-note { display: none !important; }
+      body { background: white; color: black; }
+      .checklist-group { break-inside: avoid; box-shadow: none; border: 1px solid #ccc; margin-bottom: 16px; }
+      .check-item { padding: 8px 0; }
+      .radio-btn span { border: 2px solid #333; }
+      .checklist { padding: 20px 0; }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+  &lt;!-- Header --&gt;
+  &lt;header role="banner"&gt;
+    &lt;div class="container nav-inner"&gt;
+      &lt;a href="https://www.calling91.com/" class="logo" aria-label="Calling91 - Home"&gt;
+        &lt;svg width="32" height="32" viewBox="0 0 32 32" fill="none"&gt;
+          &lt;rect width="32" height="32" rx="8" fill="#071B3B"/&gt;
+          &lt;text x="6" y="23" font-size="16" font-weight="700" fill="#1677F2" font-family="sans-serif"&gt;C91&lt;/text&gt;
+        &lt;/svg&gt;
+        &lt;span class="logo-text"&gt;Calling&lt;span&gt;91&lt;/span&gt;&lt;/span&gt;
+      &lt;/a&gt;
+      &lt;nav aria-label="Main navigation"&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;a href="#pain-points"&gt;Challenges&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#checklist"&gt;Checklist&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#ai-opportunities"&gt;AI Opportunities&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#assessment" class="nav-cta"&gt;Free Assessment&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/nav&gt;
+    &lt;/div&gt;
+  &lt;/header&gt;
+
+  &lt;!-- Hero Section --&gt;
+  &lt;section class="hero" aria-label="Hero"&gt;
+    &lt;div class="container hero-content"&gt;
+      &lt;div class="hero-text"&gt;
+        &lt;h1&gt;The Smart &lt;span&gt;Inventory &amp;amp; Stock Control&lt;/span&gt; Checklist&lt;/h1&gt;
+        &lt;p&gt;Are you confident in your inventory management? Take this 15-point interactive checklist designed for small manufacturing businesses. Find your score, identify gaps, and discover AI-powered automation opportunities.&lt;/p&gt;
+        &lt;a href="#checklist" class="hero-cta"&gt;Start the Checklist &#8594;&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div class="hero-visual" aria-hidden="true"&gt;
+        &lt;div class="hero-checklist-preview"&gt;
+          &lt;h3&gt;What We Check&lt;/h3&gt;
+          &lt;div class="preview-item"&gt;&lt;span class="check-icon yes" aria-hidden="true">&#10003;&lt;/span&gt; Visibility &amp;amp; tracking&lt;/div&gt;
+          &lt;div class="preview-item"&gt;&lt;span class="check-icon yes" aria-hidden="true">&#10003;&lt;/span&gt; Purchase &amp;amp; reordering&lt;/div&gt;
+          &lt;div class="preview-item"&gt;&lt;span class="check-icon no" aria-hidden="true">&#10007;&lt;/span&gt; Production planning&lt;/div&gt;
+          &lt;div class="preview-item"&gt;&lt;span class="check-icon empty" aria-hidden="true">?&lt;/span&gt; Reporting &amp;amp; decisions&lt;/div&gt;
+          &lt;div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--gray-200);font-weight:700;color:var(--navy);text-align:center;"&gt;Score: &lt;span style="color:var(--electric-blue);font-size:1.3rem;"&gt;? / 15&lt;/span&gt;&lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;!-- Pain Points Section --&gt;
+  &lt;section class="pain-points" id="pain-points" aria-label="Inventory challenges"&gt;
+    &lt;div class="container"&gt;
+      &lt;div class="section-title"&gt;
+        &lt;h2&gt;Common Inventory Challenges&lt;/h2&gt;
+        &lt;p&gt;Small manufacturers face unique inventory pressures. If any of these sound familiar, our checklist will help you assess where you stand.&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="pain-grid"&gt;
+        &lt;div class="pain-card"&gt;
+          &lt;div class="icon" aria-hidden="true" style="background:#FFF3CD;"&gt;📦&lt;/div&gt;
+          &lt;h3&gt;Stock Discrepancies&lt;/h3&gt;
+          &lt;p&gt;Physical counts don't match records, leading to over-ordering or stockouts that disrupt production.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="pain-card"&gt;
+          &lt;div class="icon" aria-hidden="true" style="background:#F0F2F5;"&gt;📋&lt;/div&gt;
+          &lt;h3&gt;Spreadsheet Reliance&lt;/h3&gt;
+          &lt;p&gt;Multiple spreadsheets across teams create version conflicts and data silos that are hard to reconcile.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="pain-card"&gt;
+          &lt;div class="icon" aria-hidden="true" style="background:#D4EDDA;"&gt;⏰&lt;/div&gt;
+          &lt;h3&gt;Late Reorders&lt;/h3&gt;
+          &lt;p&gt;Without real-time stock visibility, reorder decisions are reactive rather than proactive, causing delays.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="pain-card"&gt;
+          &lt;div class="icon" aria-hidden="true" style="background:#F8D7DA;"&gt;💸&lt;/div&gt;
+          &lt;h3&gt;Dead Stock&lt;/h3&gt;
+          &lt;p&gt;Capital tied up in slow-moving or obsolete inventory that's difficult to track and harder to sell.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;!-- Checklist Section --&gt;
+  &lt;section class="checklist" id="checklist" aria-label="Inventory checklist"&gt;
+    &lt;div class="container"&gt;
+      &lt;div class="section-title"&gt;
+        &lt;h2&gt;Inventory Management Checklist&lt;/h2&gt;
+        &lt;p&gt;Answer each item with Yes or No. Your score is calculated live. All 15 items must be answered before viewing your final result.&lt;/p&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Score Display --&gt;
+      &lt;div class="score-display" aria-live="polite" aria-label="Your current score"&gt;
+        &lt;div class="score-number" id="score-number"&gt;—&lt;/div&gt;
+        &lt;div class="score-label"&gt;out of 15&lt;/div&gt;
+        &lt;div class="score-band" id="score-band" style="display:none;"&gt;&lt;/div&gt;
+        &lt;div class="unanswered-count" id="unanswered-count"&gt;&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Checklist Groups --&gt;
+      &lt;div class="checklist-groups"&gt;
+
+        &lt;!-- Group 1: Inventory Visibility --&gt;
+        &lt;div class="checklist-group"&gt;
+          &lt;h3&gt;&lt;span class="group-badge"&gt;Group 1&lt;/span&gt; Inventory Visibility&lt;/h3&gt;
+          &lt;p class="group-desc"&gt;Fundamental awareness of what you have and where it is.&lt;/p&gt;
+
+          &lt;div class="check-item" data-item="1"&gt;
+            &lt;label for="item-1a" aria-label="Stock levels are accurate"&gt;1. Stock levels are accurate across all locations&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-1a-yes"&gt;&lt;input type="radio" name="item-1a" id="item-1a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-1a-no"&gt;&lt;input type="radio" name="item-1a" id="item-1a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class="check-item" data-item="2"&gt;
+            &lt;label for="item-2a" aria-label="Stock location is known"&gt;2. Stock location (bin, warehouse, line) is known and documented&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-2a-yes"&gt;&lt;input type="radio" name="item-2a" id="item-2a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-2a-no"&gt;&lt;input type="radio" name="item-2a" id="item-2a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class="check-item" data-item="3"&gt;
+            &lt;label for="item-3a" aria-label="Raw materials, WIP, and finished goods are tracked"&gt;3. Raw materials, WIP, and finished goods are all tracked separately&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-3a-yes"&gt;&lt;input type="radio" name="item-3a" id="item-3a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-3a-no"&gt;&lt;input type="radio" name="item-3a" id="item-3a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Group 2: Stock Updates & Tracking --&gt;
+        &lt;div class="checklist-group"&gt;
+          &lt;h3&gt;&lt;span class="group-badge"&gt;Group 2&lt;/span&gt; Stock Updates &amp;amp; Tracking&lt;/h3&gt;
+          &lt;p class="group-desc"&gt;Processes that keep your inventory data current and reliable.&lt;/p&gt;
+
+          &lt;div class="check-item" data-item="4"&gt;
+            &lt;label for="item-4a" aria-label="Receipts and issues are recorded promptly"&gt;4. Stock receipts and issues are recorded promptly&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-4a-yes"&gt;&lt;input type="radio" name="item-4a" id="item-4a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-4a-no"&gt;&lt;input type="radio" name="item-4a" id="item-4a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class="check-item" data-item="5"&gt;
+            &lt;label for="item-5a" aria-label="Movements are traceable"&gt;5. All stock movements are traceable (who, what, when)&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-5a-yes"&gt;&lt;input type="radio" name="item-5a" id="item-5a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-5a-no"&gt;&lt;input type="radio" name="item-5a" id="item-5a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class="check-item" data-item="6"&gt;
+            &lt;label for="item-6a" aria-label="Spreadsheets and manual duplication are minimized"&gt;6. Spreadsheet and manual duplication are minimized across the team&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-6a-yes"&gt;&lt;input type="radio" name="item-6a" id="item-6a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-6a-no"&gt;&lt;input type="radio" name="item-6a" id="item-6a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Group 3: Purchase & Reordering --&gt;
+        &lt;div class="checklist-group"&gt;
+          &lt;h3&gt;&lt;span class="group-badge"&gt;Group 3&lt;/span&gt; Purchase &amp;amp; Reordering&lt;/h3&gt;
+          &lt;p class="group-desc"&gt;How your purchasing decisions are driven by stock data.&lt;/p&gt;
+
+          &lt;div class="check-item" data-item="7"&gt;
+            &lt;label for="item-7a" aria-label="Reorder levels are defined"&gt;7. Reorder levels (min/max) are clearly defined for each item&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-7a-yes"&gt;&lt;input type="radio" name="item-7a" id="item-7a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-7a-no"&gt;&lt;input type="radio" name="item-7a" id="item-7a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class="check-item" data-item="8"&gt;
+            &lt;label for="item-8a" aria-label="Low-stock alerts are timely"&gt;8. Low-stock alerts are timely and reach the right people&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-8a-yes"&gt;&lt;input type="radio" name="item-8a" id="item-8a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-8a-no"&gt;&lt;input type="radio" name="item-8a" id="item-8a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class="check-item" data-item="9"&gt;
+            &lt;label for="item-9a" aria-label="Purchase planning uses current stock"&gt;9. Purchase planning uses current stock data (not memory or guesses)&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-9a-yes"&gt;&lt;input type="radio" name="item-9a" id="item-9a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-9a-no"&gt;&lt;input type="radio" name="item-9a" id="item-9a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Group 4: Production & Material Planning --&gt;
+        &lt;div class="checklist-group"&gt;
+          &lt;h3&gt;&lt;span class="group-badge"&gt;Group 4&lt;/span&gt; Production &amp;amp; Material Planning&lt;/h3&gt;
+          &lt;p class="group-desc"&gt;Ensuring production runs smoothly with the right materials available.&lt;/p&gt;
+
+          &lt;div class="check-item" data-item="10"&gt;
+            &lt;label for="item-10a" aria-label="Material availability is checked before jobs"&gt;10. Material availability is checked before production jobs are released&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-10a-yes"&gt;&lt;input type="radio" name="item-10a" id="item-10a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-10a-no"&gt;&lt;input type="radio" name="item-10a" id="item-10a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class="check-item" data-item="11"&gt;
+            &lt;label for="item-11a" aria-label="Consumption is recorded"&gt;11. Material consumption per job is recorded and tracked&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-11a-yes"&gt;&lt;input type="radio" name="item-11a" id="item-11a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-11a-no"&gt;&lt;input type="radio" name="item-11a" id="item-11a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class="check-item" data-item="12"&gt;
+            &lt;label for="item-12a" aria-label="Wastage is tracked"&gt;12. Wastage, spoilage, and scrap are systematically tracked&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-12a-yes"&gt;&lt;input type="radio" name="item-12a" id="item-12a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-12a-no"&gt;&lt;input type="radio" name="item-12a" id="item-12a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Group 5: Reporting & Decisions --&gt;
+        &lt;div class="checklist-group"&gt;
+          &lt;h3&gt;&lt;span class="group-badge"&gt;Group 5&lt;/span&gt; Reporting &amp;amp; Decisions&lt;/h3&gt;
+          &lt;p class="group-desc"&gt;Using inventory data to make smarter business decisions.&lt;/p&gt;
+
+          &lt;div class="check-item" data-item="13"&gt;
+            &lt;label for="item-13a" aria-label="Stock reports are easy to access"&gt;13. Stock reports are easy to access and understand&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-13a-yes"&gt;&lt;input type="radio" name="item-13a" id="item-13a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-13a-no"&gt;&lt;input type="radio" name="item-13a" id="item-13a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class="check-item" data-item="14"&gt;
+            &lt;label for="item-14a" aria-label="Slow and dead stock is visible"&gt;14. Slow-moving and dead stock is clearly visible and reported&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-14a-yes"&gt;&lt;input type="radio" name="item-14a" id="item-14a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-14a-no"&gt;&lt;input type="radio" name="item-14a" id="item-14a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class="check-item" data-item="15"&gt;
+            &lt;label for="item-15a" aria-label="Decisions are based on current data"&gt;15. Inventory-related decisions are based on current data, not assumptions&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+              &lt;label class="radio-btn" for="item-15a-yes"&gt;&lt;input type="radio" name="item-15a" id="item-15a-yes" value="yes" aria-label="Yes"&gt;&lt;span class="yes-btn" aria-hidden="true">&#10003;&lt;/span&gt;&lt;/label&gt;
+              &lt;label class="radio-btn" for="item-15a-no"&gt;&lt;input type="radio" name="item-15a" id="item-15a-no" value="no" aria-label="No"&gt;&lt;span class="no-btn" aria-hidden="true">&#10007;&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Checklist Actions --&gt;
+      &lt;div class="checklist-actions"&gt;
+        &lt;button type="button" class="btn-primary" id="btn-submit" onclick="calculateScore()"&gt;Calculate My Score&lt;/button&gt;
+        &lt;button type="button" class="btn-secondary" onclick="window.print()" aria-label="Print the checklist"&gt;Print Checklist&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;!-- AI Automation Opportunities --&gt;
+  &lt;section class="ai-section" id="ai-opportunities" aria-label="AI automation opportunities"&gt;
+    &lt;div class="container"&gt;
+      &lt;div class="section-title"&gt;
+        &lt;h2&gt;AI Automation Opportunities&lt;/h2&gt;
+        &lt;p&gt;Modern AI can transform inventory management. Here's where the biggest opportunities typically exist.&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="ai-grid"&gt;
+        &lt;div class="ai-card"&gt;
+          &lt;div class="ai-icon" aria-hidden="true"&gt;🔔&lt;/div&gt;
+          &lt;h3&gt;Smart Stock Alerts&lt;/h3&gt;
+          &lt;p&gt;Automated notifications for low stock, overstock, and expiry warnings — delivered to the right team members.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="ai-card"&gt;
+          &lt;div class="ai-icon" aria-hidden="true"&gt;📊&lt;/div&gt;
+          &lt;h3&gt;Automated Inventory Reporting&lt;/h3&gt;
+          &lt;p&gt;AI-generated dashboards and reports that update in real-time, saving hours of manual compilation.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="ai-card"&gt;
+          &lt;div class="ai-icon" aria-hidden="true"&gt;🛒&lt;/div&gt;
+          &lt;h3&gt;Purchase-Order Workflows&lt;/h3&gt;
+          &lt;p&gt;Intelligent PO generation based on demand forecasts, stock levels, and supplier lead times.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="ai-card"&gt;
+          &lt;div class="ai-icon" aria-hidden="true"&gt;📄&lt;/div&gt;
+          &lt;h3&gt;Document &amp;amp; Invoice Processing&lt;/h3&gt;
+          &lt;p&gt;OCR and AI extract data from GRNs, invoices, and delivery notes to eliminate manual entry errors.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class="ai-card"&gt;
+          &lt;div class="ai-icon" aria-hidden="true"&gt;💡&lt;/div&gt;
+          &lt;h3&gt;Inventory Insights&lt;/h3&gt;
+          &lt;p&gt;Predictive analytics for demand forecasting, seasonal trends, and optimal safety stock levels.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="ai-note"&gt;
+        &lt;p&gt;&lt;strong&gt;Important:&lt;/strong&gt; Reliable data quality, system integrations, and human approvals are critical when implementing any AI solution. Automation enhances your team — it doesn't replace the need for disciplined inventory practices.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;!-- CTA & Lead Form Section --&gt;
+  &lt;section class="cta-section" id="assessment" aria-label="Free assessment"&gt;
+    &lt;div class="container"&gt;
+      &lt;div class="cta-box"&gt;
+        &lt;h2&gt;Ready to Automate Your Inventory?&lt;/h2&gt;
+        &lt;p&gt;Book a free Inventory Automation Opportunity Assessment and discover how Calling91 can help your manufacturing business.&lt;/p&gt;
+        &lt;form class="lead-form" id="leadForm" onsubmit="return handleFormSubmit(event)" novalidate&gt;
+          &lt;div class="form-group"&gt;
+            &lt;label for="lead-name"&gt;Name &lt;span aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;input type="text" id="lead-name" name="name" placeholder="Your full name" required aria-required="true"&gt;
+            &lt;div class="error-msg" role="alert"&gt;Please enter your name.&lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div class="form-group"&gt;
+            &lt;label for="lead-email"&gt;Business Email &lt;span aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;input type="email" id="lead-email" name="email" placeholder="name@company.com" required aria-required="true"&gt;
+            &lt;div class="error-msg" role="alert"&gt;Please enter a valid business email address.&lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div class="form-group"&gt;
+            &lt;label for="lead-company"&gt;Company &lt;span aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;input type="text" id="lead-company" name="company" placeholder="Your company name" required aria-required="true"&gt;
+            &lt;div class="error-msg" role="alert"&gt;Please enter your company name.&lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div class="form-group"&gt;
+            &lt;label for="lead-role"&gt;Role &lt;span aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;input type="text" id="lead-role" name="role" placeholder="e.g. Operations Manager, Owner" required aria-required="true"&gt;
+            &lt;div class="error-msg" role="alert"&gt;Please enter your role or title.&lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div class="form-group"&gt;
+            &lt;label for="lead-phone"&gt;Phone &lt;span class="optional"(optional)&lt;/span&gt;&lt;/label&gt;
+            &lt;input type="tel" id="lead-phone" name="phone" placeholder="+1 (555) 000-0000"&gt;
+          &lt;/div&gt;
+          &lt;div class="form-group"&gt;
+            &lt;label for="lead-challenge"&gt;Current Biggest Inventory Challenge &lt;span aria-hidden="true"&gt;*&lt;/span&gt;&lt;/label&gt;
+            &lt;textarea id="lead-challenge" name="challenge" placeholder="Tell us about your biggest inventory challenge..." required aria-required="true"&gt;&lt;/textarea&gt;
+            &lt;div class="error-msg" role="alert"&gt;Please describe your biggest inventory challenge.&lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div class="form-submit"&gt;
+            &lt;button type="submit" class="btn-primary" style="width:100%;"&gt;Request Free Assessment &#8594;&lt;/button&gt;
+          &lt;/div&gt;
+          &lt;p class="form-privacy"&gt;&lt;strong&gt;Privacy Note:&lt;/strong&gt; Submitting this form opens your email client with a pre-filled message. We do not store your data on this website. Your information is sent securely via your own email client.&lt;/p&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;!-- Footer --&gt;
+  &lt;footer role="contentinfo"&gt;
+    &lt;div class="container"&gt;
+      &lt;div class="footer-inner"&gt;
+        &lt;div class="footer-left"&gt;
+          &lt;svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"&gt;
+            &lt;rect width="32" height="32" rx="8" fill="#1677F2"/&gt;
+            &lt;text x="6" y="23" font-size="14" font-weight="700" fill="white" font-family="sans-serif"&gt;C91&lt;/text&gt;
+          &lt;/svg&gt;
+          &lt;span class="logo-text"&gt;Calling&lt;span&gt;91&lt;/span&gt;&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;ul class="footer-links"&gt;
+          &lt;li&gt;&lt;a href="https://www.calling91.com/"&gt;calling91.com&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#checklist"&gt;Checklist&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#assessment"&gt;Assessment&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;div class="footer-copy"&gt;&amp;copy; 2026 Calling91. All rights reserved. &lt;a href="https://www.calling91.com/"&gt;www.calling91.com&lt;/a&gt;&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/footer&gt;
+
+  &lt;!-- JavaScript --&gt;
+  &lt;script&gt;
+    (function() {
+      // Update score live on radio change
+      const radios = document.querySelectorAll('.check-item input[type="radio"]');
+      radios.forEach(function(radio) {
+        radio.addEventListener('change', calculateScore);
+      });
+    })();
+
+    function getCheckedRadio(name) {
+      const checked = document.querySelector('input[name="' + name + '"]:checked');
+      return checked ? checked.value : null;
+    }
+
+    function getTotalItems() {
+      const groups = document.querySelectorAll('.checklist-group');
+      let total = 0;
+      groups.forEach(function(g) {
+        total += g.querySelectorAll('.check-item').length;
+      });
+      return total;
+    }
+
+    function getItemNames() {
+      const items = document.querySelectorAll('.check-item label[for]');
+      const names = [];
+      items.forEach(function(lbl) {
+        names.push(lbl.textContent.trim());
+      });
+      return names;
+    }
+
+    function calculateScore() {
+      const totalItems = getTotalItems();
+      const itemNames = getItemNames();
+      let answered = 0;
+      let yesCount = 0;
+      const answers = [];
+
+      for (let i = 0; i &lt; itemNames.length; i++) {
+        // Find the name attribute for this item
+        const itemEl = document.querySelectorAll('.check-item')[i];
+        const radios = itemEl.querySelectorAll('input[type="radio"]');
+        let val = null;
+        radios.forEach(function(r) {
+          if (r.checked) val = r.value;
+        });
+        if (val) {
+          answered++;
+          if (val === 'yes') yesCount++;
+          answers.push({ name: itemNames[i], value: val });
+        }
+      }
+
+      const scoreEl = document.getElementById('score-number');
+      const bandEl = document.getElementById('score-band');
+      const unansweredEl = document.getElementById('unanswered-count');
+
+      scoreEl.textContent = answered === 0 ? '—' : yesCount;
+
+      if (answered &lt; totalItems) {
+        unansweredEl.textContent = answered + ' of ' + totalItems + ' answered — ' + (totalItems - answered) + ' remaining.';
+        bandEl.style.display = 'none';
+        return;
+      }
+
+      unansweredEl.textContent = '';
+      scoreEl.textContent = yesCount;
+      bandEl.style.display = 'inline-block';
+
+      if (yesCount >= 13) {
+        bandEl.textContent = '🟢 13–15: Strong foundation';
+        bandEl.className = 'score-band band-strong';
+      } else if (yesCount >= 8) {
+        bandEl.textContent = '🟡 8–12: Room for improvement';
+        bandEl.className = 'score-band band-room';
+      } else {
+        bandEl.textContent = '🔴 0–7: Automation opportunity';
+        bandEl.className = 'score-band band-opportunity';
+      }
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const form = document.getElementById('leadForm');
+      const name = document.getElementById('lead-name');
+      const email = document.getElementById('lead-email');
+      const company = document.getElementById('lead-company');
+      const role = document.getElementById('lead-role');
+      const phone = document.getElementById('lead-phone');
+      const challenge = document.getElementById('lead-challenge');
+
+      // Reset errors
+      form.querySelectorAll('.form-group').forEach(function(g) { g.classList.remove('has-error'); });
+
+      let hasError = false;
+
+      if (!name.value.trim()) { name.closest('.form-group').classList.add('has-error'); hasError = true; }
+      if (!email.value.trim() || !email.value.match(/^[^@]+@[^@]+\.[^@]+$/)) { email.closest('.form-group').classList.add('has-error'); hasError = true; }
+      if (!company.value.trim()) { company.closest('.form-group').classList.add('has-error'); hasError = true; }
+      if (!role.value.trim()) { role.closest('.form-group').classList.add('has-error'); hasError = true; }
+      if (!challenge.value.trim()) { challenge.closest('.form-group').classList.add('has-error'); hasError = true; }
+
+      if (hasError) return false;
+
+      // Get current score
+      const score = document.getElementById('score-number').textContent;
+      const band = document.getElementById('score-band');
+      const bandText = band.style.display !== 'none' ? band.textContent.trim() : '';
+
+      // Build mailto subject and body
+      const subject = encodeURIComponent('Inventory Automation Opportunity Assessment Request');
+      const bodyParts = [
+        'New Assessment Request via Calling91 Inventory Checklist',
+        '',
+        'Name: ' + name.value.trim(),
+        'Business Email: ' + email.value.trim(),
+        'Company: ' + company.value.trim(),
+        'Role: ' + role.value.trim(),
+        phone.value.trim() ? 'Phone: ' + phone.value.trim() : 'Phone: (not provided)',
+        '',
+        'Biggest Inventory Challenge:',
+        challenge.value.trim(),
+        '',
+        '--- Checklist Results ---'
+      ];
+
+      if (score !== '—' &amp;&amp; score !== '') {
+        bodyParts.push('Score: ' + score + ' / 15');
+        if (bandText) {
+          bodyParts.push('Score Band: ' + bandText);
+        }
+        bodyParts.push('');
+        bodyParts.push('Checklist Answers:');
+        const answers = document.querySelectorAll('.check-item');
+        answers.forEach(function(ans, i) {
+          const label = ans.querySelector('label').textContent.trim();
+          const checked = ans.querySelector('input[type="radio"]:checked');
+          const val = checked ? checked.value.toUpperCase() : 'NOT ANSWERED';
+          bodyParts.push((i+1) + '. ' + label + ': ' + val);
+        });
+      } else {
+        bodyParts.push('Checklist not completed.');
+      }
+
+      const body = encodeURIComponent(bodyParts.join('\n'));
+      window.location.href = 'mailto:phdart@gmail.com?subject=' + subject + '&amp;body=' + body;
+
+      return false;
+    }
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
